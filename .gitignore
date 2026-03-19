@@ -2,4 +2,6 @@ __pycache__/
 .DS_Store
 .venv/
 .pytest_cache/
-.claude/
+# Exclude .claude settings/memory but keep commands (slash commands ship with repo)
+.claude/*
+!.claude/commands/

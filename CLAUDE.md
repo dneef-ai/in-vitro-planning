@@ -1,65 +1,87 @@
 # In Vitro Experiment Planning
 
-## Project Purpose
-This tool generates lab planning sheets (CSV) for in vitro rumen fermentation experiments. The user describes what they want to test this week; you help design the experiment, then generate YAML config files and CSV lab sheets.
+## Welcome
 
-## How to Start Every Session
-When the user opens this project, immediately:
-1. Read `docs/plans/` for the most recent design doc to understand what was last run
-2. Ask what experiment they want to set up — they will describe compounds, doses, and systems
-3. Use the **brainstorming skill** to work through the design (bottle counts, doses, stock prep, vehicle equalization) before writing any files
-4. Once the design is approved, generate: a dated subfolder, YAML configs, and CSV files
-5. At end of session, ask the user for the path to their daily/weekly log and update it
+When the user opens this project, greet them and offer:
 
-## Project Folder Structure
-All files are organised into dated subfolders (`DD-MM-YYYY/`). Root contains only source code and config:
-- `calculator.py`, `config_loader.py`, `csv_writer.py`, `generate.py` — source code
-- `compounds.yaml`, `CLAUDE.md`, `.gitignore` — config
-- `docs/plans/` — design documents
+> "Ready to plan an experiment? Type `/project:plan-experiment` to get started, or just tell me what you'd like to test this week."
+
+If they describe an experiment directly (molecules, doses, etc.), follow the same flow as the plan-experiment command.
+
+## What This Tool Does
+
+This project generates lab planning sheets (CSV) and SciSpot LIMS files for in vitro rumen fermentation experiments. The user describes what they want to test; you help design the experiment (treatments, doses, stock prep, controls), then generate the files.
 
 ## Generating Files
+
 ```bash
-python3 generate.py <config.yaml>
-# CSV is written to the same folder as the YAML
+source .venv/bin/activate
+python3 generate.py <config1.yaml> [config2.yaml ...]
 ```
-Each experiment goes in its own subfolder: `DD-MM-YYYY/`
-- YAML files: `DDMMYY_system1.yaml`, `DDMMYY_system2.yaml`
-- CSVs: auto-generated with `output_name` from YAML
+
+Each experiment goes in a dated subfolder: `DD-MM-YYYY/`
+- YAML configs: `DDMMYY_system1.yaml`, `DDMMYY_system2.yaml`
+- CSVs: auto-generated from `output_name` in YAML
+- Always run `generate.py` with ALL configs for a date to get correct SciSpot output
 
 ## Compound Library
-`compounds.yaml` — shared library of MW and stock defaults. Add new compounds here when first used. Key entries:
+
+`compounds.yaml` contains all tested compounds with MW, solvents, CAS numbers, and SciSpot IDs. When the user mentions a new compound, add it here before generating configs.
+
+Key compounds:
 - **AB01** — methane inhibitor, pre-existing stock 1 mg/ml; full dose = 60 µl, half = 30 µl
-- **AB02** — pyromellitic diimide, prepared in DMSO; standard dose 4 mg/L, 60 µl aliquot, 5 mL stock (20 mg in 5 mL DMSO)
-- **Rhein** — MW 284.22, prepared in 0.1N NaOH; max solubility ~10 mg/mL; use serial dilution from master stock
+- **AB02** — standard control molecule (as of Mar 2026). 4 mg/L in 60 µL DMSO from 5 mL stock (20 mg in 5 mL DMSO). ~27% VFA suppression. Use as default control in AB03/AB04 experiments.
+- **Rhein** — MW 284.22, 0.1N NaOH solvent, max 10 mg/mL solubility. Use serial dilution from master stock.
 
-## Rhein Stock Preparation (Serial Dilution)
-Weigh once into a master stock, dilute to working stocks — avoids multiple weighings.
-- Minimum aliquot volume to stay within 10 mg/mL solubility at 125 µM: **250 µl**
-- Master: weigh X mg into Y mL 0.1N NaOH → 10 mg/mL; dilute portions to each working stock concentration
-- Working stock mass formula: `target_µM × (284.22/1000) × (bottle_mL / aliquot_µL) × stock_mL`
-- Example (Feb 23): 70 mg master in 7 mL → 5 working stocks at 25/50/75/100/125 µM
+## Rules You Must Follow
 
-## Vehicle Equalization
-Always equalize solvents across all bottles in a system:
-- **NaOH systems**: add plain 0.1N NaOH (same volume as Rhein aliquot) to all non-Rhein bottles
-- **DMSO systems**: add plain DMSO (60 µl) to all non-AB02 bottles
+These are scientific constraints. Apply them silently when designing experiments — don't ask the user about them unless there's a conflict.
 
-## DMSO Volume Limit
-**Maximum 60 µL DMSO (or DMSO-dissolved compound) per bottle.** DMSO is biologically active at higher volumes — it caused ~18% CH4 decrease on its own at 120 µL (Feb 2). When designing stock concentrations for DMSO-soluble compounds, always ensure the aliquot volume stays ≤ 60 µL. If an existing stock is too dilute to deliver the target dose in 60 µL, accept the lower achievable dose rather than exceeding the DMSO limit.
+### DMSO Limit
+**Maximum 60 µL DMSO (or DMSO-dissolved compound) per bottle.** DMSO is biologically active — at 120 µL it caused ~18% CH4 decrease on its own (Feb 2 experiment). Design stock concentrations so the aliquot stays ≤ 60 µL. If a dose can't be delivered in 60 µL, accept the lower achievable dose rather than exceeding 60 µL.
+
+### Vehicle Equalization
+When a system uses DMSO or NaOH for some treatments, add the same volume of plain solvent to control bottles so all bottles receive the same solvent background.
+- DMSO systems: add 60 µL plain DMSO to TMR and other non-DMSO-compound bottles
+- NaOH systems: add matched volume of 0.1N NaOH to non-treatment bottles
+
+### Stock Preparation Rules
+- Anything under 10 mg per bottle → make a stock solution
+- Anything over 10 mg per bottle → weigh directly into bottle
+- Water-soluble: standard 250–500 µL aliquot from 5 mL stock
+- DMSO-soluble: 60 µL aliquot from 1–5 mL stock (concentration must be high enough to deliver dose in 60 µL)
+- Serial dilution for dose-response: one master stock at max concentration, dilute to working stocks
+
+### Bottle Limits
+- Maximum 26 bottles per system (13 treatments × 2 replicates)
+- System 2 can be smaller (e.g., 18 bottles = 9 treatments × 2 replicates)
 
 ## CSV Format
 `Bottle, Sample, [pre-existing cols], Additive 1, (stock prep), Additive 2, (stock prep), (empty)`
-- Pre-existing compounds (type: pre_existing) get their own named column
-- Stock prep shown on first replicate row only; blank on second
+- Pre-existing compounds (type: `pre_existing`) get their own named column
+- Stock prep text shown on first replicate row only; blank on second replicate
 - `stock_prep_note` field in YAML overrides auto-calculated stock prep text
 
-## Experiment History (recent)
-- **2026-02-09**: AB02 at 0.9 and 4 mg/L; quinone screening with AB01 half-dose
-- **2026-02-16**: Rhein 25/50/75 µM ± AB01 half/full; best result: Rhein 75 µM + AB01 full (-4.7% vs TMR)
-- **2026-02-23**: Rhein 25–125 µM ± AB01 (System 1, 26 bottles); Rhein 25–100 µM ± AB02 (System 2, 18 bottles)
+## After Generating
 
-## Key Scientific Context
+Always commit and push experiment files to GitHub so the team can see them:
+```bash
+git add DD-MM-YYYY/
+git add compounds.yaml  # if new compounds were added
+git commit -m "experiment: DD-MM-YYYY [brief description]"
+git push origin main
+```
+
+## Experiment History
+
+- **Feb 9**: AB02 at 0.9 and 4 mg/L; quinone screening with AB01 half-dose
+- **Feb 16**: Rhein 25/50/75 µM ± AB01 half/full; best: Rhein 75 µM + AB01 full (-4.7% vs TMR)
+- **Feb 23**: Rhein 25–125 µM ± AB01 (System 1); Rhein 25–100 µM ± AB02 (System 2)
+- **Mar 2**: AB03 Companion Screen (System 1, 26 bottles); AB04 Hit Screen (System 2, 18 bottles)
+- **Mar 16**: AB04 Nitrogen Screen (System 1, 26 bottles); AB03 WLP Acetate Recovery (System 2, 18 bottles)
+
+## Scientific Context
+
 - **AB01** suppresses methane 87–100% but causes VFA deficit (-3% to -35% depending on inoculum)
-- **Rhein** acts as extracellular electron shuttle; dose-linear propionate increase; performs better at higher doses with full AB01
-- **AB02** (pyromellitic diimide): 4 mg/L ≈ 10 mg/kg DM in vivo; ~27% VFA suppression, different mechanism from AB01 (less H2 accumulation)
-- Analysis reports live in `/Users/danielneef/Projects/Fermentation-Analysis/reports/`
+- **Rhein** acts as extracellular electron shuttle; dose-linear propionate increase; works better at higher doses with full AB01
+- **AB02** (pyromellitic diimide): 4 mg/L ≈ 10 mg/kg DM in vivo; ~27% VFA suppression, different mechanism from AB01 (less H₂ accumulation)
