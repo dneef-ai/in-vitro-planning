@@ -2,7 +2,11 @@
 
 ## Welcome
 
-When the user opens this project, greet them and offer:
+When the user opens this project:
+
+1. Pull the latest changes: `git pull origin main`
+2. Activate the Python environment: `source .venv/bin/activate`
+3. Greet them and offer:
 
 > "Ready to plan an experiment? Type `/project:plan-experiment` to get started, or just tell me what you'd like to test this week."
 

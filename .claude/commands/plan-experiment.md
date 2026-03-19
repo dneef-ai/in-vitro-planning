@@ -2,6 +2,16 @@
 
 You are helping a lab scientist plan an in vitro rumen fermentation experiment. Walk them through each step below, one at a time. Be friendly and clear — explain choices but don't overwhelm with detail.
 
+## Before Starting
+
+Pull the latest changes and activate the Python environment:
+```bash
+cd ~/Projects/In\ vitro\ Planning
+git pull origin main
+source .venv/bin/activate
+```
+If `git pull` shows merge conflicts, ask the user to check with Daniel. If the venv doesn't exist, create it: `python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt`
+
 ## Step 1: Which Project?
 
 Ask: "Which project is this experiment for?"
@@ -103,7 +113,7 @@ Once approved:
    - Set `output_name` to a descriptive name like `"DD-MM-YYYY Project Name"`
 3. **Run the generator**:
    ```bash
-   python3 generate.py DD-MM-YYYY/DDMMYY_system1.yaml DD-MM-YYYY/DDMMYY_system2.yaml
+   source .venv/bin/activate && python3 generate.py DD-MM-YYYY/DDMMYY_system1.yaml DD-MM-YYYY/DDMMYY_system2.yaml
    ```
    This produces: lab planning CSVs + SciSpot compound/bottle CSVs
 4. **Show the generated CSV** to the user for a final check
@@ -128,10 +138,14 @@ After generation:
 
 If `generate.py` fails:
 - Read the error message carefully
-- Common issues: missing compound in `compounds.yaml`, bad YAML indentation, missing field
+- Common issues:
+  - `ModuleNotFoundError: No module named 'yaml'` → venv not activated. Run `source .venv/bin/activate` first.
+  - `KeyError: 'compound_name'` → compound not in `compounds.yaml`. Add it and re-run.
+  - YAML indentation errors → check that all lines use spaces (not tabs) and nested items are indented consistently
+  - Missing required field → check existing YAML files in `16-03-2026/` for the correct format
 - Fix the YAML and re-run — don't edit the CSVs directly
 
 If the user wants to change something after generation:
 - Edit the YAML config
-- Re-run `python3 generate.py` on the changed file
+- Re-run `source .venv/bin/activate && python3 generate.py` on the changed file
 - Commit + push the update

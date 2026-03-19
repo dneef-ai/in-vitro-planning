@@ -1,6 +1,38 @@
 # First-Time Setup Guide
 
-**This file is meant to be pasted into a Claude Code session.** Claude will read these instructions and walk you through each step interactively.
+## Before You Start (do this part yourself)
+
+You need to do these steps manually before Claude Code can help with the rest.
+
+### 1. Install Claude Code
+
+Claude Code is a command-line AI assistant. You need a Claude Pro, Team, or Max subscription to use it (ask Daniel if you don't have one).
+
+Open **Terminal** (find it in Applications → Utilities, or search Spotlight for "Terminal") and run:
+
+```bash
+# Install Homebrew (macOS package manager) if you don't have it
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+# Install Node.js (required by Claude Code)
+brew install node
+
+# Install Claude Code
+npm install -g @anthropic-ai/claude-code
+```
+
+### 2. Launch Claude Code
+
+In Terminal, type:
+```bash
+claude
+```
+
+The first time, it will ask you to log in with your Anthropic/Claude account. Follow the prompts.
+
+### 3. Paste the rest of this file
+
+Once Claude Code is running, copy everything below the line and paste it in. Claude will walk you through the remaining setup.
 
 ---
 
@@ -16,11 +48,6 @@ This keeps all code projects organised in one place.
 
 ## Step 2: Install Prerequisites
 
-### Node.js (required for Claude Code)
-Check: `node --version`
-- If missing, install: `brew install node` (macOS) or download from nodejs.org
-- Need version 18 or higher
-
 ### Python 3
 Check: `python3 --version`
 - If missing, install: `brew install python3` (macOS)
@@ -29,6 +56,12 @@ Check: `python3 --version`
 ### Git
 Check: `git --version`
 - Should already be installed on macOS. If not: `xcode-select --install`
+
+### GitHub CLI (for pushing experiment files)
+Check: `gh --version`
+- If missing: `brew install gh`
+- Then authenticate: `gh auth login` — follow the browser prompts to log in with GitHub
+- This is needed so Madeleine can push her experiment plans to the shared repo
 
 ## Step 3: Clone the Repository
 
@@ -43,13 +76,14 @@ cd "In vitro Planning"
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install pyyaml
+pip install -r requirements.txt
 ```
 
 ## Step 5: Verify Everything Works
 
 Run the generator on an existing experiment config to make sure it works:
 ```bash
+cd ~/Projects/In\ vitro\ Planning
 source .venv/bin/activate
 python3 generate.py 16-03-2026/160326_system1.yaml
 ```
@@ -75,11 +109,14 @@ git config user.email "madeleine@agteria.com"
 
 Tell the user:
 
-> **Setup complete!** To plan your next experiment, type:
+> **Setup complete!** To plan your next experiment, open this project folder in Claude Code:
 >
-> `/project:plan-experiment`
+> ```bash
+> cd ~/Projects/In\ vitro\ Planning
+> claude
+> ```
 >
-> This will walk you through choosing molecules, concentrations, and generating all the lab sheets.
+> Then type `/project:plan-experiment` to design an experiment.
 
 ---
 
