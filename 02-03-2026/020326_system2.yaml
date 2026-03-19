@@ -1,0 +1,81 @@
+experiment:
+  date: "2026-03-02"
+  output_name: "02-03-2026 AB04 Hit Screen"
+  system: system2
+
+defaults:
+  bottle_volume_mL: 60
+  replicates: 2
+
+# AB04 anti-protozoal hit screen — first 3 compounds
+#
+# Stock preparation:
+#   Berberine chloride (MW 371.82): dissolve in H₂O, 250 µl aliquot, 5 mL stock
+#     25 µM: 11.2 mg in 5 mL H₂O (2.23 mg/mL) — dissolves at RT
+#     100 µM: 44.6 mg in 5 mL H₂O (8.92 mg/mL) — warm water to dissolve
+#   Oryzalin (MW 346.36): dissolve in DMSO, 60 µl aliquot, 3 mL stock
+#     10 µM: 10.4 mg in 3 mL DMSO (3.46 mg/mL)
+#     50 µM: 52.0 mg in 3 mL DMSO (17.32 mg/mL)
+#   Imidazole (MW 68.08): weigh directly into bottle (no stock)
+#     50 mM: 204 mg per bottle
+#     100 mM: 408 mg per bottle
+#
+# No solvent equalization — DMSO only in DMSO control and oryzalin bottles
+
+treatments:
+  - name: TMR
+    additives: []
+
+  - name: DMSO
+    additives:
+      - name: DMSO
+        volume_uL: 60
+
+  - name: AB01
+    additives:
+      - compound: AB01
+        volume_uL: 60
+
+  - name: Berberine 25 µM
+    additives:
+      - compound: berberine_chloride
+        target_uM: 25
+        aliquot_uL: 250
+        stock_volume_mL: 5
+        solvent: "H₂O"
+
+  - name: Berberine 100 µM
+    additives:
+      - compound: berberine_chloride
+        target_uM: 100
+        aliquot_uL: 250
+        stock_volume_mL: 5
+        solvent: "H₂O"
+
+  - name: Imidazole 50 mM
+    additives:
+      - compound: imidazole
+        target_uM: 50000
+        stock_prep_note: "Weigh 204 mg directly into bottle"
+
+  - name: Imidazole 100 mM
+    additives:
+      - compound: imidazole
+        target_uM: 100000
+        stock_prep_note: "Weigh 408 mg directly into bottle"
+
+  - name: Oryzalin 10 µM
+    additives:
+      - compound: oryzalin
+        target_uM: 10
+        aliquot_uL: 60
+        stock_volume_mL: 3
+        solvent: "DMSO"
+
+  - name: Oryzalin 50 µM
+    additives:
+      - compound: oryzalin
+        target_uM: 50
+        aliquot_uL: 60
+        stock_volume_mL: 3
+        solvent: "DMSO"

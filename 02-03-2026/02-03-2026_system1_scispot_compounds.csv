@@ -1,0 +1,12 @@
+Compound,Compound ID,Cas number,Stock Prepared,Amount (mg),Solvent amount (mL),Solvent,Target Conc (µM),Target Conc (mg/mL),Silage (mg),Rumen fluid vol (mL)
+AB01,CHEM000121,,Yes,10,10,H₂O,,0.001,1000,60
+Coenzyme B12 (adenosylcobalamin) 10 µM,CHEM000084,13870-90-1,Yes,19,5,H₂O,10,0.0158,1000,60
+α-Ketoisocaproic acid 10000 µM,CHEM000124,816-66-0,No,,,,10000,1.3014,1000,60
+Niacin (nicotinic acid) 1000 µM,CHEM000001,59-67-6,Yes,73.9,5,H₂O,1000,0.12311,1000,60
+Sodium tungstate dihydrate 1000 µM,CHEM000049,10213-10-2,No,,,,1000,0.32985,1000,60
+Iron(II) sulfate heptahydrate 500 µM,CHEM000047,7782-63-0,Yes,166.8,5,H₂O,500,0.139,1000,60
+Sodium molybdate dihydrate 1000 µM,CHEM000048,10102-40-6,No,,,,1000,0.24195,1000,60
+Choline chloride 5000 µM,CHEM000051,67-48-1,No,,,,5000,0.6981,1000,60
+L-Ascorbic acid 5000 µM,CHEM000003,50-81-7,No,,,,5000,0.8806,1000,60
+Itaconic acid 5000 µM,CHEM000135,97-65-4,No,,,,5000,0.6505,1000,60
+Rhein 75 µM,CHEM000081,478-43-3,Yes,15.3,3,0.1N NaOH,75,0.02132,1000,60

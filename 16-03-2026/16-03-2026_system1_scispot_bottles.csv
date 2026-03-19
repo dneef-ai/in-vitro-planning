@@ -1,0 +1,27 @@
+Internal bottle number,Sample number,Sample name,Sample Type,Replicate number,Compound details,Compound ID
+1,1,TMR,Single,1,,
+18,1,TMR,Single,2,,
+3,2,DMSO Vehicle,Single,1,DMSO (60 µl),
+20,2,DMSO Vehicle,Single,2,DMSO (60 µl),
+5,3,AB02,Single,1,AB02 (60 µl),CHEM000120
+22,3,AB02,Single,2,AB02 (60 µl),CHEM000120
+7,4,"Monensin 10 µM (10 µM, 6.93 mg/L)",Single,1,Monensin sodium salt 10 µM (60 µl),CHEM000225
+23,4,"Monensin 10 µM (10 µM, 6.93 mg/L)",Single,2,Monensin sodium salt 10 µM (60 µl),CHEM000225
+8,5,"IOD 0.5 mM (500 µM, 92.48 mg/L)",Single,1,Iodoacetamide (IOD) 500 µM (500 µl),CHEM000199
+26,5,"IOD 0.5 mM (500 µM, 92.48 mg/L)",Single,2,Iodoacetamide (IOD) 500 µM (500 µl),CHEM000199
+10,6,"PMSF 3 mM (3000 µM, 522.57 mg/L)",Single,1,PMSF (Benzylsulfonyl fluoride) 3000 µM,CHEM000201
+27,6,"PMSF 3 mM (3000 µM, 522.57 mg/L)",Single,2,PMSF (Benzylsulfonyl fluoride) 3000 µM,CHEM000201
+11,7,"Fenbendazole 50 µM (50 µM, 14.97 mg/L)",Single,1,Fenbendazole 50 µM (60 µl),CHEM000197
+28,7,"Fenbendazole 50 µM (50 µM, 14.97 mg/L)",Single,2,Fenbendazole 50 µM (60 µl),CHEM000197
+12,8,"Berberine 100 µM (100 µM, 37.18 mg/L)",Single,1,Berberine chloride 100 µM (500 µl),CHEM000203
+30,8,"Berberine 100 µM (100 µM, 37.18 mg/L)",Single,2,Berberine chloride 100 µM (500 µl),CHEM000203
+13,9,"Curcumin 25 µM (25 µM, 9.21 mg/L)",Single,1,Curcumin 25 µM (60 µl),CHEM000202
+31,9,"Curcumin 25 µM (25 µM, 9.21 mg/L)",Single,2,Curcumin 25 µM (60 µl),CHEM000202
+14,10,"DPA 1 mM (1000 µM, 167.12 mg/L)",Single,1,"DPA (2,6-Pyridinedicarboxylic acid) 1000 µM (500 µl)",CHEM000215
+32,10,"DPA 1 mM (1000 µM, 167.12 mg/L)",Single,2,"DPA (2,6-Pyridinedicarboxylic acid) 1000 µM (500 µl)",CHEM000215
+15,11,"Picolinic acid 1 mM (1000 µM, 123.11 mg/L)",Single,1,Picolinic acid 1000 µM (500 µl),CHEM000219
+34,11,"Picolinic acid 1 mM (1000 µM, 123.11 mg/L)",Single,2,Picolinic acid 1000 µM (500 µl),CHEM000219
+16,12,"Orotic acid 1 mM (1000 µM, 156.1 mg/L)",Single,1,Orotic acid 1000 µM (60 µl),CHEM000221
+35,12,"Orotic acid 1 mM (1000 µM, 156.1 mg/L)",Single,2,Orotic acid 1000 µM (60 µl),CHEM000221
+17,13,"2,2-Dimethylsuccinic acid 1 mM (1000 µM, 146.14 mg/L)",Single,1,"2,2-Dimethylsuccinic acid 1000 µM (60 µl)",CHEM000220
+36,13,"2,2-Dimethylsuccinic acid 1 mM (1000 µM, 146.14 mg/L)",Single,2,"2,2-Dimethylsuccinic acid 1000 µM (60 µl)",CHEM000220

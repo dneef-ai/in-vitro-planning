@@ -1,0 +1,12 @@
+Compound,Compound ID,Cas number,Stock Prepared,Amount (mg),Solvent amount (mL),Solvent,Target Conc (µM),Target Conc (mg/mL),Silage (mg),Rumen fluid vol (mL)
+AB02,CHEM000120,2550-73-4,Yes,,,DMSO,,,1000,60
+Monensin sodium salt 10 µM,CHEM000225,22373-78-0,Yes,6.9,1,DMSO,10,0.00693,1000,60
+Iodoacetamide (IOD) 500 µM,CHEM000199,144-48-9,Yes,55.5,5,H₂O,500,0.09248,1000,60
+PMSF (Benzylsulfonyl fluoride) 3000 µM,CHEM000201,329-98-6,No,,,,3000,0.52257,1000,60
+Fenbendazole 50 µM,CHEM000197,43210-67-9,Yes,15,1,DMSO,50,0.01497,1000,60
+Berberine chloride 100 µM,CHEM000203,633-65-8,Yes,22.3,5,H₂O,100,0.03718,1000,60
+Curcumin 25 µM,CHEM000202,458-37-7,Yes,9.2,1,DMSO,25,0.00921,1000,60
+"DPA (2,6-Pyridinedicarboxylic acid) 1000 µM",CHEM000215,499-83-2,Yes,100.3,5,H₂O,1000,0.16712,1000,60
+Picolinic acid 1000 µM,CHEM000219,98-98-6,Yes,73.9,5,H₂O,1000,0.12311,1000,60
+Orotic acid 1000 µM,CHEM000221,65-86-1,Yes,156.1,1,DMSO,1000,0.1561,1000,60
+"2,2-Dimethylsuccinic acid 1000 µM",CHEM000220,597-43-3,Yes,146.1,1,DMSO,1000,0.14614,1000,60

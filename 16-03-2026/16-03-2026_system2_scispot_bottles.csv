@@ -1,0 +1,33 @@
+Internal bottle number,Sample number,Sample name,Sample Type,Replicate number,Compound details,Compound ID
+1.1,1,TMR,Single,1,DMSO (60 µl),
+10.1,1,TMR,Single,2,DMSO (60 µl),
+2.1,2,AB02,Single,1,AB02 (60 µl),CHEM000120
+11.1,2,AB02,Single,2,AB02 (60 µl),CHEM000120
+3.1,3,"AB02 + Sodium formate 10 mM (10000 µM, 680.1 mg/L)",Combination,1,AB02 (60 µl),CHEM000120
+3.1,3,"AB02 + Sodium formate 10 mM (10000 µM, 680.1 mg/L)",Combination,1,Sodium formate 10000 µM (500 µl),CHEM000028
+12.1,3,"AB02 + Sodium formate 10 mM (10000 µM, 680.1 mg/L)",Combination,2,AB02 (60 µl),CHEM000120
+12.1,3,"AB02 + Sodium formate 10 mM (10000 µM, 680.1 mg/L)",Combination,2,Sodium formate 10000 µM (500 µl),CHEM000028
+4.1,4,"AB02 + Calcium folinate 10 µM (10 µM, 5.12 mg/L)",Combination,1,AB02 (60 µl),CHEM000120
+4.1,4,"AB02 + Calcium folinate 10 µM (10 µM, 5.12 mg/L)",Combination,1,Calcium folinate 10 µM (50 µl),CHEM000209
+13.1,4,"AB02 + Calcium folinate 10 µM (10 µM, 5.12 mg/L)",Combination,2,AB02 (60 µl),CHEM000120
+13.1,4,"AB02 + Calcium folinate 10 µM (10 µM, 5.12 mg/L)",Combination,2,Calcium folinate 10 µM (50 µl),CHEM000209
+5.1,5,"AB02 + Vitamin B12 9 µM (9 µM, 12.2 mg/L)",Combination,1,AB02 (60 µl),CHEM000120
+5.1,5,"AB02 + Vitamin B12 9 µM (9 µM, 12.2 mg/L)",Combination,1,Vitamin B12 (cyanocobalamin) 9 µM (50 µl),CHEM000213
+14.1,5,"AB02 + Vitamin B12 9 µM (9 µM, 12.2 mg/L)",Combination,2,AB02 (60 µl),CHEM000120
+14.1,5,"AB02 + Vitamin B12 9 µM (9 µM, 12.2 mg/L)",Combination,2,Vitamin B12 (cyanocobalamin) 9 µM (50 µl),CHEM000213
+6.1,6,"AB02 + 2-Ketoglutaric acid 5 mM (5000 µM, 730.5 mg/L)",Combination,1,AB02 (60 µl),CHEM000120
+6.1,6,"AB02 + 2-Ketoglutaric acid 5 mM (5000 µM, 730.5 mg/L)",Combination,1,2-Ketoglutaric acid 5000 µM (500 µl),CHEM000100
+15.1,6,"AB02 + 2-Ketoglutaric acid 5 mM (5000 µM, 730.5 mg/L)",Combination,2,AB02 (60 µl),CHEM000120
+15.1,6,"AB02 + 2-Ketoglutaric acid 5 mM (5000 µM, 730.5 mg/L)",Combination,2,2-Ketoglutaric acid 5000 µM (500 µl),CHEM000100
+7.1,7,"AB02 + Oxaloacetic acid 5 mM (5000 µM, 660.35 mg/L)",Combination,1,AB02 (60 µl),CHEM000120
+7.1,7,"AB02 + Oxaloacetic acid 5 mM (5000 µM, 660.35 mg/L)",Combination,1,Oxaloacetic acid 5000 µM (500 µl),CHEM000086
+16.1,7,"AB02 + Oxaloacetic acid 5 mM (5000 µM, 660.35 mg/L)",Combination,2,AB02 (60 µl),CHEM000120
+16.1,7,"AB02 + Oxaloacetic acid 5 mM (5000 µM, 660.35 mg/L)",Combination,2,Oxaloacetic acid 5000 µM (500 µl),CHEM000086
+8.1,8,"AB02 + Nickel chloride 20 µM (20 µM, 4.75 mg/L)",Combination,1,AB02 (60 µl),CHEM000120
+8.1,8,"AB02 + Nickel chloride 20 µM (20 µM, 4.75 mg/L)",Combination,1,Nickel chloride hexahydrate 20 µM (50 µl),CHEM000072
+17.1,8,"AB02 + Nickel chloride 20 µM (20 µM, 4.75 mg/L)",Combination,2,AB02 (60 µl),CHEM000120
+17.1,8,"AB02 + Nickel chloride 20 µM (20 µM, 4.75 mg/L)",Combination,2,Nickel chloride hexahydrate 20 µM (50 µl),CHEM000072
+9.1,9,"AB02 + Malonic acid 10 mM (10000 µM, 1040.6 mg/L)",Combination,1,AB02 (60 µl),CHEM000120
+9.1,9,"AB02 + Malonic acid 10 mM (10000 µM, 1040.6 mg/L)",Combination,1,Malonic acid 10000 µM (500 µl),CHEM000106
+18.1,9,"AB02 + Malonic acid 10 mM (10000 µM, 1040.6 mg/L)",Combination,2,AB02 (60 µl),CHEM000120
+18.1,9,"AB02 + Malonic acid 10 mM (10000 µM, 1040.6 mg/L)",Combination,2,Malonic acid 10000 µM (500 µl),CHEM000106

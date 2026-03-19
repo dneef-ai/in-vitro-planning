@@ -1,0 +1,19 @@
+Internal bottle number,Sample number,Sample name,Sample Type,Replicate number,Compound details,Compound ID
+1.1,1,TMR,Single,1,,
+10.1,1,TMR,Single,2,,
+2.1,2,DMSO,Single,1,DMSO (60 µl),
+11.1,2,DMSO,Single,2,DMSO (60 µl),
+3.1,3,AB01,Single,1,AB01 (60 µl),CHEM000121
+12.1,3,AB01,Single,2,AB01 (60 µl),CHEM000121
+4.1,4,"Berberine 25 µM (25 µM, 9.3 mg/L)",Single,1,Berberine chloride 25 µM (250 µl),CHEM000203
+13.1,4,"Berberine 25 µM (25 µM, 9.3 mg/L)",Single,2,Berberine chloride 25 µM (250 µl),CHEM000203
+5.1,5,"Berberine 100 µM (100 µM, 37.18 mg/L)",Single,1,Berberine chloride 100 µM (250 µl),CHEM000203
+14.1,5,"Berberine 100 µM (100 µM, 37.18 mg/L)",Single,2,Berberine chloride 100 µM (250 µl),CHEM000203
+6.1,6,"Imidazole 50 mM (50000 µM, 3404 mg/L)",Single,1,Imidazole 50000 µM,CHEM000200
+15.1,6,"Imidazole 50 mM (50000 µM, 3404 mg/L)",Single,2,Imidazole 50000 µM,CHEM000200
+7.1,7,"Imidazole 100 mM (100000 µM, 6808 mg/L)",Single,1,Imidazole 100000 µM,CHEM000200
+16.1,7,"Imidazole 100 mM (100000 µM, 6808 mg/L)",Single,2,Imidazole 100000 µM,CHEM000200
+8.1,8,"Oryzalin 10 µM (10 µM, 3.46 mg/L)",Single,1,Oryzalin 10 µM (60 µl),CHEM000198
+17.1,8,"Oryzalin 10 µM (10 µM, 3.46 mg/L)",Single,2,Oryzalin 10 µM (60 µl),CHEM000198
+9.1,9,"Oryzalin 50 µM (50 µM, 17.32 mg/L)",Single,1,Oryzalin 50 µM (60 µl),CHEM000198
+18.1,9,"Oryzalin 50 µM (50 µM, 17.32 mg/L)",Single,2,Oryzalin 50 µM (60 µl),CHEM000198

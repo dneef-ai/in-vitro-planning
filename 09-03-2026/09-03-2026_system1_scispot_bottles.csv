@@ -1,0 +1,45 @@
+Internal bottle number,Sample number,Sample name,Sample Type,Replicate number,Compound details,Compound ID
+1,1,Blank,Single,1,,
+18,1,Blank,Single,2,,
+3,2,TMR,Single,1,,
+20,2,TMR,Single,2,,
+5,3,AB01,Single,1,AB01 (60 µl),CHEM000121
+22,3,AB01,Single,2,AB01 (60 µl),CHEM000121
+7,4,AB01 + DMSO,Single,1,AB01 (60 µl),CHEM000121
+23,4,AB01 + DMSO,Single,2,AB01 (60 µl),CHEM000121
+8,5,"AB01 + Chrysophanol 12.5 µM (12.5 µM, 3.18 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+8,5,"AB01 + Chrysophanol 12.5 µM (12.5 µM, 3.18 mg/L)",Combination,1,Chrysophanol 12.5 µM (60 µl),
+26,5,"AB01 + Chrysophanol 12.5 µM (12.5 µM, 3.18 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+26,5,"AB01 + Chrysophanol 12.5 µM (12.5 µM, 3.18 mg/L)",Combination,2,Chrysophanol 12.5 µM (60 µl),
+10,6,"AB01 + Plumbagin 100 µM (100 µM, 18.82 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+10,6,"AB01 + Plumbagin 100 µM (100 µM, 18.82 mg/L)",Combination,1,Plumbagin 100 µM (30 µl),
+27,6,"AB01 + Plumbagin 100 µM (100 µM, 18.82 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+27,6,"AB01 + Plumbagin 100 µM (100 µM, 18.82 mg/L)",Combination,2,Plumbagin 100 µM (30 µl),
+11,7,"AB01 + Oryzalin 50 µM (50 µM, 17.32 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+11,7,"AB01 + Oryzalin 50 µM (50 µM, 17.32 mg/L)",Combination,1,Oryzalin 50 µM (60 µl),CHEM000198
+28,7,"AB01 + Oryzalin 50 µM (50 µM, 17.32 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+28,7,"AB01 + Oryzalin 50 µM (50 µM, 17.32 mg/L)",Combination,2,Oryzalin 50 µM (60 µl),CHEM000198
+12,8,"AB01 + Coenzyme B12 10 µM (10 µM, 15.8 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+12,8,"AB01 + Coenzyme B12 10 µM (10 µM, 15.8 mg/L)",Combination,1,Coenzyme B12 (adenosylcobalamin) 10 µM (250 µl),CHEM000084
+30,8,"AB01 + Coenzyme B12 10 µM (10 µM, 15.8 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+30,8,"AB01 + Coenzyme B12 10 µM (10 µM, 15.8 mg/L)",Combination,2,Coenzyme B12 (adenosylcobalamin) 10 µM (250 µl),CHEM000084
+13,9,AB01 + GLDH 5 U,Combination,1,AB01 (60 µl),CHEM000121
+13,9,AB01 + GLDH 5 U,Combination,1,Glutamate dehydrogenase (33 µl),
+31,9,AB01 + GLDH 5 U,Combination,2,AB01 (60 µl),CHEM000121
+31,9,AB01 + GLDH 5 U,Combination,2,Glutamate dehydrogenase (33 µl),
+14,10,AB01 + LDH,Combination,1,AB01 (60 µl),CHEM000121
+14,10,AB01 + LDH,Combination,1,L-Lactate dehydrogenase (1000 µl),
+32,10,AB01 + LDH,Combination,2,AB01 (60 µl),CHEM000121
+32,10,AB01 + LDH,Combination,2,L-Lactate dehydrogenase (1000 µl),
+15,11,AB01 + ADH,Combination,1,AB01 (60 µl),CHEM000121
+15,11,AB01 + ADH,Combination,1,Alcohol dehydrogenase (1000 µl),
+34,11,AB01 + ADH,Combination,2,AB01 (60 µl),CHEM000121
+34,11,AB01 + ADH,Combination,2,Alcohol dehydrogenase (1000 µl),
+16,12,AB01 + Alanine DH 5 U,Combination,1,AB01 (60 µl),CHEM000121
+16,12,AB01 + Alanine DH 5 U,Combination,1,Alanine dehydrogenase (66 µl),
+35,12,AB01 + Alanine DH 5 U,Combination,2,AB01 (60 µl),CHEM000121
+35,12,AB01 + Alanine DH 5 U,Combination,2,Alanine dehydrogenase (66 µl),
+17,13,AB01 + Malic DH 5 U,Combination,1,AB01 (60 µl),CHEM000121
+17,13,AB01 + Malic DH 5 U,Combination,1,Malic dehydrogenase (100 µl),
+36,13,AB01 + Malic DH 5 U,Combination,2,AB01 (60 µl),CHEM000121
+36,13,AB01 + Malic DH 5 U,Combination,2,Malic dehydrogenase (100 µl),

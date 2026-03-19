@@ -1,0 +1,11 @@
+Compound,Cas number,Amount (mg),Solvent amount (mL),Solvent,Target Conc (µM),Target Conc (mg/mL)
+AB01,,,,,,
+Humic Acid,,,,,,0.5
+Menadione sodium bisulfite,,27.6,10,H₂O,50,0.01382
+FMN-Na (riboflavin-5′-phosphate),,23.9,10,H₂O,25,0.0114
+"1,2-Naphthoquinone-4-sulfonate, sodium (NQS)",,52,10,H₂O,100,0.02602
+"Disodium Anthraquinone-2,6-disulfonate",,82.5,10,H₂O,100,0.04123
+Folic Acid,,44.1,10,H₂O,50,0.02207
+myo-Inositol,,18,10,H₂O,50,0.00901
+AB02,2550-73-4,9,5,DMSO,,0.0009
+AB02,2550-73-4,40,5,DMSO,,0.004

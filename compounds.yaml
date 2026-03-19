@@ -1,0 +1,299 @@
+# Reusable compound library for in vitro fermentation experiments.
+# MW values are weighing MW (includes salt form if applicable).
+# display_mw is the base molecule MW used for µM↔mg/L conversion if different.
+
+AB01:
+  display_name: "AB01"
+  type: pre_existing
+  stock_concentration: "1 mg/ml"
+  stock_concentration_mg_mL: 1.0
+  stock_amount_mg: 10
+  stock_solvent_volume_mL: 10
+  solvent: "H₂O"
+  cas_number: ""
+  scispot_id: "CHEM000121"
+
+AB02:
+  display_name: "AB02"
+  type: prepared
+  mw: 216.15
+  weighing_mw: 216.15
+  solvent: DMSO
+  stock_volume_mL: 5
+  aliquot_uL: 60
+  target_mg_L: 4
+  cas_number: "2550-73-4"
+  scispot_id: "CHEM000120"
+
+humic_acid:
+  display_name: "Humic Acid"
+  dose_type: direct_mass
+  cas_number: "1415-93-6"
+  scispot_id: "CHEM000073"
+
+menadione_sodium_bisulfite:
+  display_name: "Menadione sodium bisulfite"
+  mw: 276.24
+  weighing_mw: 276.24
+  cas_number: "130-37-0"
+  scispot_id: "CHEM000079"
+
+fmn_na:
+  display_name: "FMN-Na (riboflavin-5\u2032-phosphate)"
+  mw: 478.33
+  weighing_mw: 478.33
+  cas_number: "130-40-5"
+  scispot_id: "CHEM000083"
+
+nqs:
+  display_name: "1,2-Naphthoquinone-4-sulfonate, sodium (NQS)"
+  mw: 260.20
+  weighing_mw: 260.20
+  cas_number: "521-24-4"
+  scispot_id: "CHEM000094"
+
+aqds:
+  display_name: "Disodium Anthraquinone-2,6-disulfonate"
+  mw: 412.30
+  weighing_mw: 412.30
+  cas_number: "853-68-9"
+  scispot_id: "CHEM000066"
+
+folic_acid:
+  display_name: "Folic Acid"
+  mw: 441.40
+  weighing_mw: 441.40
+  cas_number: "59-30-3"
+  scispot_id: "CHEM000055"
+
+myo_inositol:
+  display_name: "myo-Inositol"
+  mw: 180.16
+  weighing_mw: 180.16
+  cas_number: "87-89-8"
+  scispot_id: "CHEM000052"
+
+rhein:
+  display_name: "Rhein"
+  mw: 284.22
+  weighing_mw: 284.22
+  cas_number: "478-43-3"
+  scispot_id: "CHEM000081"
+
+berberine_chloride:
+  display_name: "Berberine chloride"
+  mw: 371.82
+  weighing_mw: 371.82
+  cas_number: "633-65-8"
+  scispot_id: "CHEM000203"
+
+oryzalin:
+  display_name: "Oryzalin"
+  mw: 346.36
+  weighing_mw: 346.36
+  cas_number: "19044-88-3"
+  scispot_id: "CHEM000198"
+
+coenzyme_b12:
+  display_name: "Coenzyme B12 (adenosylcobalamin)"
+  mw: 1579.58
+  weighing_mw: 1579.58
+  cas_number: "13870-90-1"
+  scispot_id: "CHEM000084"
+
+alpha_ketoisocaproate:
+  display_name: "α-Ketoisocaproic acid"
+  mw: 130.14
+  weighing_mw: 130.14
+  cas_number: "816-66-0"
+  scispot_id: "CHEM000124"
+
+niacin:
+  display_name: "Niacin (nicotinic acid)"
+  mw: 123.11
+  weighing_mw: 123.11
+  cas_number: "59-67-6"
+  scispot_id: "CHEM000001"
+
+sodium_tungstate:
+  display_name: "Sodium tungstate dihydrate"
+  mw: 329.85
+  weighing_mw: 329.85
+  cas_number: "10213-10-2"
+  scispot_id: "CHEM000049"
+
+iron_ii_sulfate:
+  display_name: "Iron(II) sulfate heptahydrate"
+  mw: 278.01
+  weighing_mw: 278.01
+  cas_number: "7782-63-0"
+  scispot_id: "CHEM000047"
+
+sodium_molybdate:
+  display_name: "Sodium molybdate dihydrate"
+  mw: 241.95
+  weighing_mw: 241.95
+  cas_number: "10102-40-6"
+  scispot_id: "CHEM000048"
+
+choline_chloride:
+  display_name: "Choline chloride"
+  mw: 139.62
+  weighing_mw: 139.62
+  cas_number: "67-48-1"
+  scispot_id: "CHEM000051"
+
+thiamine_hcl:
+  display_name: "Thiamine hydrochloride (Vitamin B1)"
+  mw: 337.27
+  weighing_mw: 337.27
+  cas_number: "67-03-8"
+
+ascorbic_acid:
+  display_name: "L-Ascorbic acid"
+  mw: 176.12
+  weighing_mw: 176.12
+  cas_number: "50-81-7"
+  scispot_id: "CHEM000003"
+
+itaconic_acid:
+  display_name: "Itaconic acid"
+  mw: 130.10
+  weighing_mw: 130.10
+  cas_number: "97-65-4"
+  scispot_id: "CHEM000135"
+
+imidazole:
+  display_name: "Imidazole"
+  mw: 68.08
+  weighing_mw: 68.08
+  cas_number: "288-32-4"
+  scispot_id: "CHEM000200"
+
+chrysophanol:
+  display_name: "Chrysophanol"
+  mw: 254.24
+  weighing_mw: 254.24
+  cas_number: "481-74-3"
+
+plumbagin:
+  display_name: "Plumbagin"
+  mw: 188.18
+  weighing_mw: 188.18
+  cas_number: "481-42-5"
+
+# ── AB04 compounds (added 2026-03-12) ──
+
+monensin:
+  display_name: "Monensin sodium salt"
+  mw: 692.86
+  weighing_mw: 692.86
+  cas_number: "22373-78-0"
+  scispot_id: "CHEM000225"
+
+iodoacetamide:
+  display_name: "Iodoacetamide (IOD)"
+  mw: 184.96
+  weighing_mw: 184.96
+  cas_number: "144-48-9"
+  scispot_id: "CHEM000199"
+
+pmsf:
+  display_name: "PMSF (Benzylsulfonyl fluoride)"
+  mw: 174.19
+  weighing_mw: 174.19
+  cas_number: "329-98-6"
+  scispot_id: "CHEM000201"
+
+fenbendazole:
+  display_name: "Fenbendazole"
+  mw: 299.35
+  weighing_mw: 299.35
+  cas_number: "43210-67-9"
+  scispot_id: "CHEM000197"
+
+curcumin:
+  display_name: "Curcumin"
+  mw: 368.39
+  weighing_mw: 368.39
+  cas_number: "458-37-7"
+  scispot_id: "CHEM000202"
+
+dpa:
+  display_name: "DPA (2,6-Pyridinedicarboxylic acid)"
+  mw: 167.12
+  weighing_mw: 167.12
+  cas_number: "499-83-2"
+  scispot_id: "CHEM000215"
+
+picolinic_acid:
+  display_name: "Picolinic acid"
+  mw: 123.11
+  weighing_mw: 123.11
+  cas_number: "98-98-6"
+  scispot_id: "CHEM000219"
+
+orotic_acid:
+  display_name: "Orotic acid"
+  mw: 156.10
+  weighing_mw: 156.10
+  cas_number: "65-86-1"
+  scispot_id: "CHEM000221"
+
+dimethylsuccinic_acid:
+  display_name: "2,2-Dimethylsuccinic acid"
+  mw: 146.14
+  weighing_mw: 146.14
+  cas_number: "597-43-3"
+  scispot_id: "CHEM000220"
+
+# ── AB03 WLP compounds (added 2026-03-12) ──
+
+sodium_formate:
+  display_name: "Sodium formate"
+  mw: 68.01
+  weighing_mw: 68.01
+  cas_number: "141-53-7"
+  scispot_id: "CHEM000028"
+
+calcium_folinate:
+  display_name: "Calcium folinate"
+  mw: 511.50
+  weighing_mw: 511.50
+  cas_number: "1492-18-8"
+  scispot_id: "CHEM000209"
+
+vitamin_b12:
+  display_name: "Vitamin B12 (cyanocobalamin)"
+  mw: 1355.40
+  weighing_mw: 1355.40
+  cas_number: "68-19-9"
+  scispot_id: "CHEM000213"
+
+ketoglutaric_acid:
+  display_name: "2-Ketoglutaric acid"
+  mw: 146.10
+  weighing_mw: 146.10
+  cas_number: "328-50-7"
+  scispot_id: "CHEM000100"
+
+oxaloacetic_acid:
+  display_name: "Oxaloacetic acid"
+  mw: 132.07
+  weighing_mw: 132.07
+  cas_number: "328-42-7"
+  scispot_id: "CHEM000086"
+
+nickel_chloride:
+  display_name: "Nickel chloride hexahydrate"
+  mw: 237.69
+  weighing_mw: 237.69
+  cas_number: "7791-20-0"
+  scispot_id: "CHEM000072"
+
+malonic_acid:
+  display_name: "Malonic acid"
+  mw: 104.06
+  weighing_mw: 104.06
+  cas_number: "141-82-2"
+  scispot_id: "CHEM000106"

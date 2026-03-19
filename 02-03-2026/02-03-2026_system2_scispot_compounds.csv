@@ -1,0 +1,8 @@
+Compound,Compound ID,Cas number,Stock Prepared,Amount (mg),Solvent amount (mL),Solvent,Target Conc (µM),Target Conc (mg/mL),Silage (mg),Rumen fluid vol (mL)
+AB01,CHEM000121,,Yes,10,10,H₂O,,0.001,1000,60
+Berberine chloride 25 µM,CHEM000203,633-65-8,Yes,11.2,5,H₂O,25,0.0093,1000,60
+Berberine chloride 100 µM,CHEM000203,633-65-8,Yes,44.6,5,H₂O,100,0.03718,1000,60
+Imidazole 50000 µM,CHEM000200,288-32-4,No,,,,50000,3.404,1000,60
+Imidazole 100000 µM,CHEM000200,288-32-4,No,,,,100000,6.808,1000,60
+Oryzalin 10 µM,CHEM000198,19044-88-3,Yes,10.4,3,DMSO,10,0.00346,1000,60
+Oryzalin 50 µM,CHEM000198,19044-88-3,Yes,52,3,DMSO,50,0.01732,1000,60

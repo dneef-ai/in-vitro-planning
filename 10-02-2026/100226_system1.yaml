@@ -1,0 +1,123 @@
+experiment:
+  date: "2026-02-10"
+
+defaults:
+  bottle_volume_mL: 60
+  replicates: 2
+
+compounds:
+  AB01:
+    type: pre_existing
+    stock_concentration: "1 mg/ml"
+  AB02:
+    type: prepared
+    solvent: DMSO
+    stock_volume_mL: 5
+    aliquot_uL: 30
+
+treatments:
+  - name: Blank
+
+  - name: TMR
+
+  - name: AB01
+    additives:
+      - compound: AB01
+        volume_uL: 60
+
+  - name: AB01 Half
+    additives:
+      - compound: AB01
+        volume_uL: 30
+
+  - name: "AB01Half + Humic Acid"
+    additives:
+      - compound: AB01
+        volume_uL: 30
+      - name: Humic Acid
+        dose_type: direct_mass
+        target_mg_L: 500
+
+  - name: "AB01Half + Menadione sodium bisulfite"
+    additives:
+      - compound: AB01
+        volume_uL: 30
+      - name: Menadione sodium bisulfite
+        target_uM: 50
+        mw: 276.4
+        stock_volume_mL: 10
+        aliquot_uL: 300
+        solvent: "H\u2082O"
+
+  - name: "AB01Half + FMN-Na (riboflavin-5\u2032-phosphate)"
+    additives:
+      - compound: AB01
+        volume_uL: 30
+      - name: "FMN-Na (riboflavin-5\u2032-phosphate)"
+        target_uM: 25
+        mw: 456
+        weighing_mw: 478.33
+        stock_volume_mL: 10
+        aliquot_uL: 300
+        solvent: "H\u2082O"
+
+  - name: "AB01Half + 1,2-Naphthoquinone-4-sulfonate, sodium (NQS)"
+    additives:
+      - compound: AB01
+        volume_uL: 30
+      - name: "1,2-Naphthoquinone-4-sulfonate, sodium (NQS)"
+        target_uM: 100
+        mw: 260.2
+        stock_volume_mL: 10
+        aliquot_uL: 300
+        solvent: "H\u2082O"
+
+  - name: "AB01Half + Disodium Anthraquinone-2,6-disulfonate"
+    additives:
+      - compound: AB01
+        volume_uL: 30
+      - name: "Disodium Anthraquinone-2,6-disulfonate"
+        target_uM: 100
+        mw: 412.3
+        stock_volume_mL: 10
+        aliquot_uL: 300
+        solvent: "H\u2082O"
+
+  - name: "AB01Half + Folic Acid"
+    additives:
+      - compound: AB01
+        volume_uL: 30
+      - name: Folic Acid
+        target_uM: 50
+        mw: 441.4
+        stock_volume_mL: 10
+        aliquot_uL: 300
+        solvent: "H\u2082O"
+
+  - name: "AB01Half + myo-Inositol"
+    additives:
+      - compound: AB01
+        volume_uL: 30
+      - name: myo-Inositol
+        target_uM: 50
+        mw: 180.16
+        stock_volume_mL: 10
+        aliquot_uL: 300
+        solvent: "H\u2082O"
+
+  - name: DMSO
+    additives:
+      - name: DMSO
+        volume_uL: 30
+
+  - name: AB02
+    additives:
+      - compound: AB02
+        target_mg_L: 0.9
+        aliquot_uL: 30
+
+  - name: AB02
+    additives:
+      - compound: AB02
+        target_mg_L: 4
+        aliquot_uL: 30

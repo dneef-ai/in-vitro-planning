@@ -1,0 +1,130 @@
+experiment:
+  date: "2026-02-16"
+  output_name: "16-02-2026 Rhein"
+
+defaults:
+  bottle_volume_mL: 60
+  replicates: 2
+
+compounds:
+  AB01:
+    type: pre_existing
+    stock_concentration: "1 mg/ml"
+
+treatments:
+  - name: Blank
+    additives:
+      - name: 0.1N NaOH
+        volume_uL: 150
+
+  - name: 0.1N NaOH
+    additives:
+      - name: 0.1N NaOH
+        volume_uL: 150
+
+  - name: AB01
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - name: 0.1N NaOH
+        volume_uL: 150
+
+  - name: AB01 Half
+    additives:
+      - compound: AB01
+        volume_uL: 30
+      - name: 0.1N NaOH
+        volume_uL: 150
+
+  - name: "Rhein25"
+    additives:
+      - name: Rhein
+        target_uM: 25
+        mw: 284.22
+        stock_volume_mL: 5
+        aliquot_uL: 150
+        solvent: "0.1N NaOH"
+
+  - name: "Rhein50"
+    additives:
+      - name: Rhein
+        target_uM: 50
+        mw: 284.22
+        stock_volume_mL: 5
+        aliquot_uL: 150
+        solvent: "0.1N NaOH"
+
+  - name: "Rhein75"
+    additives:
+      - name: Rhein
+        target_uM: 75
+        mw: 284.22
+        stock_volume_mL: 5
+        aliquot_uL: 150
+        solvent: "0.1N NaOH"
+
+  - name: "AB01Half + Rhein25"
+    additives:
+      - compound: AB01
+        volume_uL: 30
+      - name: Rhein
+        target_uM: 25
+        mw: 284.22
+        stock_volume_mL: 5
+        aliquot_uL: 150
+        solvent: "0.1N NaOH"
+
+  - name: "AB01Half + Rhein50"
+    additives:
+      - compound: AB01
+        volume_uL: 30
+      - name: Rhein
+        target_uM: 50
+        mw: 284.22
+        stock_volume_mL: 5
+        aliquot_uL: 150
+        solvent: "0.1N NaOH"
+
+  - name: "AB01Half + Rhein75"
+    additives:
+      - compound: AB01
+        volume_uL: 30
+      - name: Rhein
+        target_uM: 75
+        mw: 284.22
+        stock_volume_mL: 5
+        aliquot_uL: 150
+        solvent: "0.1N NaOH"
+
+  - name: "AB01 + Rhein25"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - name: Rhein
+        target_uM: 25
+        mw: 284.22
+        stock_volume_mL: 5
+        aliquot_uL: 150
+        solvent: "0.1N NaOH"
+
+  - name: "AB01 + Rhein50"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - name: Rhein
+        target_uM: 50
+        mw: 284.22
+        stock_volume_mL: 5
+        aliquot_uL: 150
+        solvent: "0.1N NaOH"
+
+  - name: "AB01 + Rhein75"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - name: Rhein
+        target_uM: 75
+        mw: 284.22
+        stock_volume_mL: 5
+        aliquot_uL: 150
+        solvent: "0.1N NaOH"

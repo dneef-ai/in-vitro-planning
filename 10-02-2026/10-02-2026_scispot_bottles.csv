@@ -1,0 +1,39 @@
+Internal bottle number,Sample name,Sample Type,Replicate number,Compound details
+3,AB01,Single,1,AB01 (60 µl)
+4,AB01 Half,Single,1,AB01 (30 µl)
+5,AB01Half + Humic Acid (500 mg/L),Combination,1,AB01 (30 µl)
+5,AB01Half + Humic Acid (500 mg/L),Combination,1,Humic Acid 500 mg/L
+6,"AB01Half + Menadione sodium bisulfite (50 µM, 13.82 mg/L)",Combination,1,AB01 (30 µl)
+6,"AB01Half + Menadione sodium bisulfite (50 µM, 13.82 mg/L)",Combination,1,Menadione sodium bisulfite 50 µM (300 µl)
+7,"AB01Half + FMN-Na (riboflavin-5′-phosphate) (25 µM, 11.4 mg/L)",Combination,1,AB01 (30 µl)
+7,"AB01Half + FMN-Na (riboflavin-5′-phosphate) (25 µM, 11.4 mg/L)",Combination,1,FMN-Na (riboflavin-5′-phosphate) 25 µM (300 µl)
+8,"AB01Half + 1,2-Naphthoquinone-4-sulfonate, sodium (NQS) (100 µM, 26.02 mg/L)",Combination,1,AB01 (30 µl)
+8,"AB01Half + 1,2-Naphthoquinone-4-sulfonate, sodium (NQS) (100 µM, 26.02 mg/L)",Combination,1,"1,2-Naphthoquinone-4-sulfonate, sodium (NQS) 100 µM (300 µl)"
+9,"AB01Half + Disodium Anthraquinone-2,6-disulfonate (100 µM, 41.23 mg/L)",Combination,1,AB01 (30 µl)
+9,"AB01Half + Disodium Anthraquinone-2,6-disulfonate (100 µM, 41.23 mg/L)",Combination,1,"Disodium Anthraquinone-2,6-disulfonate 100 µM (300 µl)"
+10,"AB01Half + Folic Acid (50 µM, 22.07 mg/L)",Combination,1,AB01 (30 µl)
+10,"AB01Half + Folic Acid (50 µM, 22.07 mg/L)",Combination,1,Folic Acid 50 µM (300 µl)
+11,"AB01Half + myo-Inositol (50 µM, 9.01 mg/L)",Combination,1,AB01 (30 µl)
+11,"AB01Half + myo-Inositol (50 µM, 9.01 mg/L)",Combination,1,myo-Inositol 50 µM (300 µl)
+12,DMSO,Single,1,DMSO (30 µl)
+13,AB02 (0.9 mg/L),Single,1,AB02 0.9 mg/L (30 µl)
+14,AB02 (4 mg/L),Single,1,AB02 4 mg/L (30 µl)
+17,AB01,Single,2,AB01 (60 µl)
+18,AB01 Half,Single,2,AB01 (30 µl)
+19,AB01Half + Humic Acid (500 mg/L),Combination,2,AB01 (30 µl)
+19,AB01Half + Humic Acid (500 mg/L),Combination,2,Humic Acid 500 mg/L
+20,"AB01Half + Menadione sodium bisulfite (50 µM, 13.82 mg/L)",Combination,2,AB01 (30 µl)
+20,"AB01Half + Menadione sodium bisulfite (50 µM, 13.82 mg/L)",Combination,2,Menadione sodium bisulfite 50 µM (300 µl)
+21,"AB01Half + FMN-Na (riboflavin-5′-phosphate) (25 µM, 11.4 mg/L)",Combination,2,AB01 (30 µl)
+21,"AB01Half + FMN-Na (riboflavin-5′-phosphate) (25 µM, 11.4 mg/L)",Combination,2,FMN-Na (riboflavin-5′-phosphate) 25 µM (300 µl)
+22,"AB01Half + 1,2-Naphthoquinone-4-sulfonate, sodium (NQS) (100 µM, 26.02 mg/L)",Combination,2,AB01 (30 µl)
+22,"AB01Half + 1,2-Naphthoquinone-4-sulfonate, sodium (NQS) (100 µM, 26.02 mg/L)",Combination,2,"1,2-Naphthoquinone-4-sulfonate, sodium (NQS) 100 µM (300 µl)"
+23,"AB01Half + Disodium Anthraquinone-2,6-disulfonate (100 µM, 41.23 mg/L)",Combination,2,AB01 (30 µl)
+23,"AB01Half + Disodium Anthraquinone-2,6-disulfonate (100 µM, 41.23 mg/L)",Combination,2,"Disodium Anthraquinone-2,6-disulfonate 100 µM (300 µl)"
+24,"AB01Half + Folic Acid (50 µM, 22.07 mg/L)",Combination,2,AB01 (30 µl)
+24,"AB01Half + Folic Acid (50 µM, 22.07 mg/L)",Combination,2,Folic Acid 50 µM (300 µl)
+25,"AB01Half + myo-Inositol (50 µM, 9.01 mg/L)",Combination,2,AB01 (30 µl)
+25,"AB01Half + myo-Inositol (50 µM, 9.01 mg/L)",Combination,2,myo-Inositol 50 µM (300 µl)
+26,DMSO,Single,2,DMSO (30 µl)
+27,AB02 (0.9 mg/L),Single,2,AB02 0.9 mg/L (30 µl)
+28,AB02 (4 mg/L),Single,2,AB02 4 mg/L (30 µl)

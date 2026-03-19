@@ -1,0 +1,7 @@
+Compound,Cas number,Amount (mg),Solvent amount (mL),Solvent,Target Conc (µM),Target Conc (mg/mL)
+AB01,,,,,,
+Rhein,,14.2,5,0.1N NaOH,25,0.00711
+Rhein,,28.4,5,0.1N NaOH,50,0.01421
+Rhein,,42.6,5,0.1N NaOH,75,0.02132
+Menadione sodium bisulfite,,27.6,10,H₂O,50,0.01382
+Menadione sodium bisulfite,,55.3,10,H₂O,100,0.02764

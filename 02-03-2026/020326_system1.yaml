@@ -1,0 +1,124 @@
+experiment:
+  date: "2026-03-02"
+  output_name: "02-03-2026 AB03 Companion Screen"
+  system: system1
+
+defaults:
+  bottle_volume_mL: 60
+  replicates: 2
+
+# AB03 companion molecule screen — Tier 1 non-quinone AB01 companions
+#
+# Stock preparation:
+#   Coenzyme B12 (MW 1579.58): 19 mg in 5 mL H₂O → 3.79 mg/mL, 250 µl aliquot
+#   Niacin (MW 123.11): 74 mg in 5 mL H₂O → 14.77 mg/mL, 500 µl aliquot
+#   Iron(II) sulfate·7H₂O (MW 278.01): 167 mg in 5 mL H₂O → 33.36 mg/mL, 250 µl aliquot
+#   Rhein (MW 284.22): 16 mg in 3 mL 0.1N NaOH → 5.12 mg/mL, 250 µl aliquot
+#
+# Direct weighing (per bottle):
+#   α-Ketoisocaproate Na (MW 152.1): 91 mg per bottle (10 mM)
+#   Sodium tungstate·2H₂O (MW 329.85): 20 mg per bottle (1 mM)
+#   Sodium molybdate·2H₂O (MW 241.95): 15 mg per bottle (1 mM)
+#   Choline chloride (MW 139.62): 42 mg per bottle (5 mM)
+#   L-Ascorbic acid (MW 176.12): 53 mg per bottle (5 mM)
+#   Itaconic acid (MW 130.10): 39 mg per bottle (5 mM)
+
+treatments:
+  - name: Blank
+    additives: []
+
+  - name: TMR
+    additives: []
+
+  - name: AB01
+    additives:
+      - compound: AB01
+        volume_uL: 60
+
+  - name: "AB01 + Coenzyme B12 10 µM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: coenzyme_b12
+        target_uM: 10
+        aliquot_uL: 250
+        stock_volume_mL: 5
+        solvent: "H₂O"
+
+  - name: "AB01 + α-Ketoisocaproate 10 mM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: alpha_ketoisocaproate
+        target_uM: 10000
+        stock_prep_note: "Weigh 78 mg directly into bottle"
+
+  - name: "AB01 + Niacin 1 mM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: niacin
+        target_uM: 1000
+        aliquot_uL: 500
+        stock_volume_mL: 5
+        solvent: "H₂O"
+
+  - name: "AB01 + Sodium tungstate 1 mM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: sodium_tungstate
+        target_uM: 1000
+        stock_prep_note: "Weigh 20 mg directly into bottle"
+
+  - name: "AB01 + Iron(II) sulfate 0.5 mM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: iron_ii_sulfate
+        target_uM: 500
+        aliquot_uL: 250
+        stock_volume_mL: 5
+        solvent: "H₂O"
+
+  - name: "AB01 + Sodium molybdate 1 mM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: sodium_molybdate
+        target_uM: 1000
+        stock_prep_note: "Weigh 15 mg directly into bottle"
+
+  - name: "AB01 + Choline chloride 5 mM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: choline_chloride
+        target_uM: 5000
+        stock_prep_note: "Weigh 42 mg directly into bottle"
+
+  - name: "AB01 + Ascorbic acid 5 mM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: ascorbic_acid
+        target_uM: 5000
+        stock_prep_note: "Weigh 53 mg directly into bottle"
+
+  - name: "AB01 + Itaconic acid 5 mM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: itaconic_acid
+        target_uM: 5000
+        stock_prep_note: "Weigh 39 mg directly into bottle"
+
+  - name: "AB01 + Rhein 75 µM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: rhein
+        target_uM: 75
+        aliquot_uL: 250
+        stock_volume_mL: 3
+        solvent: "0.1N NaOH"

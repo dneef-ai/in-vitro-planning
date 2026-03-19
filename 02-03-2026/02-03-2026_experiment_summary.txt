@@ -1,0 +1,56 @@
+Experiment Summary — Week of 2 March 2026
+==========================================
+
+Two systems running this week: 44 bottles total.
+
+
+SYSTEM 1 — AB03 Companion Molecule Screen (filtered RF)
+--------------------------------------------------------
+26 bottles (13 treatments × 2 replicates)
+
+Testing non-quinone companion molecules alongside AB01 to find
+compounds that redirect H₂ surplus into useful VFA pathways.
+
+ #   Treatment                          Dose         Prep method
+ 1   Blank                              —            —
+ 2   TMR                                —            —
+ 3   AB01                               60 µL        —
+ 4   AB01 + Coenzyme B12                10 µM        Stock: 19 mg in 5 mL H₂O, 250 µL aliquot
+ 5   AB01 + α-Ketoisocaproate Na        10 mM        Weigh 91 mg per bottle
+ 6   AB01 + Niacin                      1 mM         Stock: 74 mg in 5 mL H₂O, 500 µL aliquot
+ 7   AB01 + Sodium tungstate            1 mM         Weigh 20 mg per bottle
+ 8   AB01 + Iron(II) sulfate            0.5 mM       Stock: 167 mg in 5 mL H₂O, 250 µL aliquot
+ 9   AB01 + Sodium molybdate            1 mM         Weigh 15 mg per bottle
+10   AB01 + Choline chloride            5 mM         Weigh 42 mg per bottle
+11   AB01 + Thiamine (B1)               1 mM         Weigh 20 mg per bottle
+12   AB01 + Itaconic acid               5 mM         Weigh 39 mg per bottle
+13   AB01 + Rhein 75 µM (pos. ctrl)     75 µM        Stock: 15 mg in 3 mL 0.1N NaOH, 250 µL aliquot
+
+No DMSO in this system. No solvent equalization needed.
+
+
+SYSTEM 2 — AB04 Anti-Protozoal Hit Screen (unfiltered RF)
+----------------------------------------------------------
+18 bottles (9 treatments × 2 replicates)
+
+Testing three compounds from the AB04 hit screen for selective
+defaunation at two doses each.
+
+ #   Treatment                          Dose         Prep method
+ 1   TMR                                —            —
+ 2   DMSO control                       60 µL        —
+ 3   AB01                               60 µL        —
+ 4   Berberine 25 µM                    25 µM        Stock: 11.2 mg in 5 mL H₂O, 250 µL aliquot
+ 5   Berberine 100 µM                   100 µM       Stock: 44.6 mg in 5 mL H₂O, 250 µL aliquot (warm to dissolve)
+ 6   Imidazole 50 mM                    50 mM        Weigh 204 mg per bottle
+ 7   Imidazole 100 mM                   100 mM       Weigh 408 mg per bottle
+ 8   Oryzalin 10 µM                     10 µM        Stock: 10.4 mg in 3 mL DMSO, 60 µL aliquot
+ 9   Oryzalin 50 µM                     50 µM        Stock: 52 mg in 3 mL DMSO, 60 µL aliquot
+
+DMSO only in treatments 2, 8, and 9.
+
+
+RUMEN FLUID PREPARATION
+------------------------
+System 1 (AB03): 350 mL filtered RF + 1400 mL buffer
+System 2 (AB04): 250 mL unfiltered RF + 1000 mL buffer

@@ -1,0 +1,122 @@
+experiment:
+  date: "2026-03-16"
+  output_name: "16-03-2026 AB04 Nitrogen Screen"
+  system: system1
+
+defaults:
+  bottle_volume_mL: 60
+  replicates: 2
+
+# AB04 Nitrogen/Protein Screen — compound screening
+#
+# 13 treatments × 2 replicates = 26 bottles
+# Groups: ionophore (monensin), protease inhibitors (IOD, PMSF),
+#         anti-protozoal (fenbendazole, berberine, curcumin),
+#         PEP mutase inhibitors (DPA, picolinic acid, orotic acid, dimethylsuccinic acid)
+#
+# DMSO vehicle: 60 µL — max DMSO per bottle
+# Water-soluble compounds added via stock solution (500 µL aliquot from 5 mL stock)
+#
+# NOTE: PMSF at 3 mM requires 31.4 mg/bottle. Cannot deliver via 60 µL DMSO stock.
+# Weigh directly into bottle — 60 µL DMSO vehicle helps solubilize.
+# PMSF degrades in water (t½ ~1 hr at rumen pH) — effect is front-loaded.
+
+compounds:
+  AB01:
+    type: prepared
+  AB02:
+    type: pre_existing
+    stock_concentration: "20 mg in 5 mL DMSO"
+
+treatments:
+  - name: TMR
+    additives: []
+
+  - name: DMSO Vehicle
+    additives:
+      - name: DMSO
+        volume_uL: 60
+
+  - name: AB02
+    additives:
+      - compound: AB02
+        volume_uL: 60
+
+  - name: "Monensin 10 µM"
+    additives:
+      - compound: monensin
+        target_uM: 10
+        aliquot_uL: 60
+        stock_volume_mL: 1
+        solvent: "DMSO"
+
+  - name: "IOD 0.5 mM"
+    additives:
+      - compound: iodoacetamide
+        target_uM: 500
+        aliquot_uL: 500
+        stock_volume_mL: 5
+        solvent: "H₂O"
+
+  - name: "PMSF 3 mM"
+    additives:
+      - compound: pmsf
+        target_uM: 3000
+        dose_type: direct_mass
+        stock_prep_note: "Weigh 31.4 mg per bottle. Add with 60 µL DMSO vehicle to help dissolve. Degrades in water — add last."
+
+  - name: "Fenbendazole 50 µM"
+    additives:
+      - compound: fenbendazole
+        target_uM: 50
+        aliquot_uL: 60
+        stock_volume_mL: 1
+        solvent: "DMSO"
+
+  - name: "Berberine 100 µM"
+    additives:
+      - compound: berberine_chloride
+        target_uM: 100
+        aliquot_uL: 500
+        stock_volume_mL: 5
+        solvent: "H₂O"
+
+  - name: "Curcumin 25 µM"
+    additives:
+      - compound: curcumin
+        target_uM: 25
+        aliquot_uL: 60
+        stock_volume_mL: 1
+        solvent: "DMSO"
+
+  - name: "DPA 1 mM"
+    additives:
+      - compound: dpa
+        target_uM: 1000
+        aliquot_uL: 500
+        stock_volume_mL: 5
+        solvent: "H₂O"
+
+  - name: "Picolinic acid 1 mM"
+    additives:
+      - compound: picolinic_acid
+        target_uM: 1000
+        aliquot_uL: 500
+        stock_volume_mL: 5
+        solvent: "H₂O"
+
+  - name: "Orotic acid 1 mM"
+    additives:
+      - compound: orotic_acid
+        target_uM: 1000
+        aliquot_uL: 60
+        stock_volume_mL: 1
+        solvent: "DMSO"
+
+  - name: "2,2-Dimethylsuccinic acid 1 mM"
+    additives:
+      - compound: dimethylsuccinic_acid
+        target_uM: 1000
+        aliquot_uL: 60
+        stock_volume_mL: 1
+        solvent: "DMSO"

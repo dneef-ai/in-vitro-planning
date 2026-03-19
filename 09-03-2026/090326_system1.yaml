@@ -1,0 +1,132 @@
+experiment:
+  date: "2026-03-09"
+  output_name: "09-03-2026 AB03 Companion Rescreen"
+  system: system1
+
+defaults:
+  bottle_volume_mL: 60
+  replicates: 2
+
+# AB03 Companion Rescreen — existing stocks only, no weighing
+#
+# All test compounds paired with AB01 full dose (60 µL).
+# Stocks from previous experiments; concentrations and volumes verified
+# from Umeå experiment setup sheets.
+#
+# Small molecule stocks (existing, in DMSO):
+#   Chrysophanol: 3.18 mg/mL in DMSO, 60 µL → 12.5 µM (from Feb 2, halved to stay ≤60 µL DMSO)
+#   Plumbagin: 37.64 mg/mL in DMSO, 30 µL → 100 µM (from Feb 9)
+#   Oryzalin: 17.32 mg/mL in DMSO, 60 µL → 50 µM (from Mar 2)
+#
+# Small molecule stocks (existing, in H₂O):
+#   Coenzyme B12: 3.79 mg/mL in H₂O, 250 µL → 10 µM (from Mar 2)
+#
+# Enzyme stocks (existing, in H₂O):
+#   GLDH: 5 mg/mL, 33 µL/bottle → 5 U (from Jan 26)
+#   LDH: 1 mg/mL, 1 mL/bottle (from Dec 16) — uses all remaining stock
+#   ADH: 1 mg/mL, 1 mL/bottle (half of Dec 16 dose) — uses all remaining stock
+#   Alanine DH: 5 mg/mL, 66 µL/bottle → 5 U (from Jan 26)
+#   Malic DH: 5 mg/mL, 100 µL/bottle → 5 U (from Jan 19)
+#
+# DMSO vehicle: 60 µL — max DMSO per bottle is 60 µL (DMSO is biologically active)
+# No blanket solvent equalization.
+# Strained rumen fluid only: ~350 mL strained RF + 1400 mL buffer
+
+treatments:
+  - name: Blank
+    additives: []
+
+  - name: TMR
+    additives: []
+
+  - name: AB01
+    additives:
+      - compound: AB01
+        volume_uL: 60
+
+  - name: AB01 + DMSO
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - name: DMSO
+        volume_uL: 60
+
+  - name: "AB01 + Chrysophanol 12.5 µM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: chrysophanol
+        target_uM: 12.5
+        aliquot_uL: 60
+        solvent: "DMSO"
+        stock_prep_note: "Existing stock 3.18 mg/mL in DMSO (Feb 2), 60 µL max DMSO"
+
+  - name: "AB01 + Plumbagin 100 µM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: plumbagin
+        target_uM: 100
+        aliquot_uL: 30
+        solvent: "DMSO"
+        stock_prep_note: "Existing stock 37.64 mg/mL in DMSO (Feb 9)"
+
+  - name: "AB01 + Oryzalin 50 µM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: oryzalin
+        target_uM: 50
+        aliquot_uL: 60
+        solvent: "DMSO"
+        stock_prep_note: "Existing stock 17.32 mg/mL in DMSO (Mar 2)"
+
+  - name: "AB01 + Coenzyme B12 10 µM"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - compound: coenzyme_b12
+        target_uM: 10
+        aliquot_uL: 250
+        solvent: "H₂O"
+        stock_prep_note: "Existing stock 3.79 mg/mL in H₂O (Mar 2)"
+
+  - name: "AB01 + GLDH 5 U"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - name: "Glutamate dehydrogenase"
+        volume_uL: 33
+        stock_prep_note: "Existing stock 5 mg/mL in H₂O (Jan 26), 33 µL → 5 U"
+
+  - name: "AB01 + LDH"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - name: "L-Lactate dehydrogenase"
+        volume_uL: 1000
+        stock_prep_note: "Existing stock 1 mg/mL in H₂O (Dec 16), 1 mL/bottle — uses all stock"
+
+  - name: "AB01 + ADH"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - name: "Alcohol dehydrogenase"
+        volume_uL: 1000
+        stock_prep_note: "Existing stock 1 mg/mL in H₂O (Dec 16), 1 mL/bottle — half of original 2 mL dose"
+
+  - name: "AB01 + Alanine DH 5 U"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - name: "Alanine dehydrogenase"
+        volume_uL: 66
+        stock_prep_note: "Existing stock 5 mg/mL in H₂O (Jan 26), 66 µL → 5 U"
+
+  - name: "AB01 + Malic DH 5 U"
+    additives:
+      - compound: AB01
+        volume_uL: 60
+      - name: "Malic dehydrogenase"
+        volume_uL: 100
+        stock_prep_note: "Existing stock 5 mg/mL in H₂O (Jan 19), 100 µL → 5 U"

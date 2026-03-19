@@ -1,0 +1,100 @@
+experiment:
+  date: "2026-02-23"
+  output_name: "23-02-2026 AB02"
+  system: system2
+
+defaults:
+  bottle_volume_mL: 60
+  replicates: 2
+
+# Stock preparation:
+#   AB02: 20 mg in 5 mL DMSO → 60 µl per bottle = 4 mg/L
+#   Rhein: serial dilution from master (see system1 YAML for dilution table)
+#     25 µM (3 mL) and 75 µM (3 mL) stocks shared with System 1
+#     50 µM (3 mL) stock shared with System 1
+#     100 µM (2 mL) stock shared with System 1
+#
+# DMSO equalization: all bottles receive 60 µl DMSO
+#   (via AB02 stock for AB02-containing treatments, or plain DMSO otherwise)
+# NaOH equalization: all bottles receive 250 µl 0.1N NaOH
+#   (via Rhein stock for Rhein-containing treatments, or plain NaOH otherwise)
+
+treatments:
+  - name: TMR
+    additives:
+      - name: 0.1N NaOH
+        volume_uL: 250
+      - name: DMSO
+        volume_uL: 60
+
+  - name: AB02
+    additives:
+      - name: 0.1N NaOH
+        volume_uL: 250
+      - compound: AB02
+
+  - name: Rhein25
+    additives:
+      - compound: rhein
+        target_uM: 25
+        aliquot_uL: 250
+        stock_volume_mL: 3
+        solvent: "0.1N NaOH"
+      - name: DMSO
+        volume_uL: 60
+
+  - name: Rhein50
+    additives:
+      - compound: rhein
+        target_uM: 50
+        aliquot_uL: 250
+        stock_volume_mL: 3
+        solvent: "0.1N NaOH"
+      - name: DMSO
+        volume_uL: 60
+
+  - name: Rhein75
+    additives:
+      - compound: rhein
+        target_uM: 75
+        aliquot_uL: 250
+        stock_volume_mL: 3
+        solvent: "0.1N NaOH"
+      - name: DMSO
+        volume_uL: 60
+
+  - name: "AB02 + Rhein25"
+    additives:
+      - compound: rhein
+        target_uM: 25
+        aliquot_uL: 250
+        stock_volume_mL: 3
+        solvent: "0.1N NaOH"
+      - compound: AB02
+
+  - name: "AB02 + Rhein50"
+    additives:
+      - compound: rhein
+        target_uM: 50
+        aliquot_uL: 250
+        stock_volume_mL: 3
+        solvent: "0.1N NaOH"
+      - compound: AB02
+
+  - name: "AB02 + Rhein75"
+    additives:
+      - compound: rhein
+        target_uM: 75
+        aliquot_uL: 250
+        stock_volume_mL: 3
+        solvent: "0.1N NaOH"
+      - compound: AB02
+
+  - name: "AB02 + Rhein100"
+    additives:
+      - compound: rhein
+        target_uM: 100
+        aliquot_uL: 250
+        stock_volume_mL: 2
+        solvent: "0.1N NaOH"
+      - compound: AB02

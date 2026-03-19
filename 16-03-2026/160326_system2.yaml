@@ -1,0 +1,111 @@
+experiment:
+  date: "2026-03-16"
+  output_name: "16-03-2026 AB03 WLP Acetate Recovery"
+  system: system2
+
+defaults:
+  bottle_volume_mL: 60
+  replicates: 2
+
+# AB03 WLP Acetate Recovery — all compounds paired with AB02
+#
+# 9 treatments × 2 replicates = 18 bottles
+# AB02 dissolved in DMSO (60 µL) — TMR control gets DMSO vehicle
+#
+# WLP cofactors/substrates: sodium formate, calcium folinate, vitamin B12, nickel chloride
+# Enzyme substrates (no enzyme): 2-KG, OAA — testing if acids alone rescue VFAs with AB02
+# SDH inhibitor: malonic acid — testing if it blocks AB02-induced propionate increase
+#
+# Vitamin B12 dose: 1 mg/g DM substrate (~0.5 mg per bottle = ~9 µM)
+# Based on Liu et al. (2022) — B12 + 3-NOP alleviated H2 accumulation
+
+compounds:
+  AB01:
+    type: prepared
+  AB02:
+    type: pre_existing
+    stock_concentration: "20 mg in 5 mL DMSO"
+
+treatments:
+  - name: TMR
+    additives:
+      - name: DMSO
+        volume_uL: 60
+
+  - name: AB02
+    additives:
+      - compound: AB02
+        volume_uL: 60
+
+  - name: "AB02 + Sodium formate 10 mM"
+    additives:
+      - compound: AB02
+        volume_uL: 60
+      - compound: sodium_formate
+        target_uM: 10000
+        aliquot_uL: 500
+        stock_volume_mL: 5
+        solvent: "H₂O"
+
+  - name: "AB02 + Calcium folinate 10 µM"
+    additives:
+      - compound: AB02
+        volume_uL: 60
+      - compound: calcium_folinate
+        target_uM: 10
+        aliquot_uL: 50
+        stock_volume_mL: 5
+        solvent: "H₂O"
+        stock_prep_note: "5.1 mg in 5 mL H₂O (2 mM stock), 50 µL/bottle. Light-sensitive — prepare fresh."
+
+  - name: "AB02 + Vitamin B12 9 µM"
+    additives:
+      - compound: AB02
+        volume_uL: 60
+      - compound: vitamin_b12
+        target_uM: 9
+        aliquot_uL: 50
+        stock_volume_mL: 5
+        solvent: "H₂O"
+        stock_prep_note: "61 mg in 5 mL H₂O (9 mM stock), 50 µL/bottle. ~1 mg/g DM. Light-sensitive."
+
+  - name: "AB02 + 2-Ketoglutaric acid 5 mM"
+    additives:
+      - compound: AB02
+        volume_uL: 60
+      - compound: ketoglutaric_acid
+        target_uM: 5000
+        aliquot_uL: 500
+        stock_volume_mL: 5
+        solvent: "H₂O"
+
+  - name: "AB02 + Oxaloacetic acid 5 mM"
+    additives:
+      - compound: AB02
+        volume_uL: 60
+      - compound: oxaloacetic_acid
+        target_uM: 5000
+        aliquot_uL: 500
+        stock_volume_mL: 5
+        solvent: "H₂O"
+
+  - name: "AB02 + Nickel chloride 20 µM"
+    additives:
+      - compound: AB02
+        volume_uL: 60
+      - compound: nickel_chloride
+        target_uM: 20
+        aliquot_uL: 50
+        stock_volume_mL: 5
+        solvent: "H₂O"
+        stock_prep_note: "2.4 mg in 5 mL H₂O (2 mM stock), 50 µL/bottle."
+
+  - name: "AB02 + Malonic acid 10 mM"
+    additives:
+      - compound: AB02
+        volume_uL: 60
+      - compound: malonic_acid
+        target_uM: 10000
+        aliquot_uL: 500
+        stock_volume_mL: 5
+        solvent: "H₂O"

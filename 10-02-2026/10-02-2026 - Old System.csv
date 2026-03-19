@@ -1,0 +1,29 @@
+Bottle,Sample,AB01,Additive 1,,,,
+1,Blank,NA,NA,NA,,1,18
+2,Blank,NA,NA,,,,
+3,TMR,NA,NA,NA,,3,20
+4,TMR,NA,NA,,,,
+5,AB01,60 µl of 1 mg/ml,NA,As normal,,5,22
+6,AB01,60 µl of 1 mg/ml,NA,,,,
+7,AB01 Half,30 µl of 1 mg/ml,NA,As normal,,7,23
+8,AB01 Half,30 µl of 1 mg/ml,NA,,,,
+9,AB01Half + Humic Acid (500 mg/L),30 µl of 1 mg/ml,30 mg,NA,,8,26
+10,AB01Half + Humic Acid (500 mg/L),30 µl of 1 mg/ml,30 mg,,,,
+11,"AB01Half + Menadione sodium bisulfite (50 µM, 13.82 mg/L)",30 µl of 1 mg/ml,300 µl,27.6 mg in 10 mL H₂O,,10,27
+12,"AB01Half + Menadione sodium bisulfite (50 µM, 13.82 mg/L)",30 µl of 1 mg/ml,300 µl,,,,
+13,"AB01Half + FMN-Na (riboflavin-5′-phosphate) (25 µM, 11.4 mg/L)",30 µl of 1 mg/ml,300 µl,23.9 mg in 10 ml in H₂O,,11,28
+14,"AB01Half + FMN-Na (riboflavin-5′-phosphate) (25 µM, 11.4 mg/L)",30 µl of 1 mg/ml,300 µl,,,,
+15,"AB01Half + 1,2-Naphthoquinone-4-sulfonate, sodium (NQS) (100 µM, 26.02 mg/L)",30 µl of 1 mg/ml,300 µl,52 mg in 10 ml H₂O,,12,30
+16,"AB01Half + 1,2-Naphthoquinone-4-sulfonate, sodium (NQS) (100 µM, 26.02 mg/L)",30 µl of 1 mg/ml,300 µl,,,,
+17,"AB01Half + Disodium Anthraquinone-2,6-disulfonate (100 µM, 41.23 mg/L)",30 µl of 1 mg/ml,300 µl,82.5 mg in 10 ml in H₂O,,13,31
+18,"AB01Half + Disodium Anthraquinone-2,6-disulfonate (100 µM, 41.23 mg/L)",30 µl of 1 mg/ml,300 µl,,,,
+19,"AB01Half + Folic Acid (50 µM, 22.07 mg/L)",30 µl of 1 mg/ml,300 µl,44 mg in 10 mL H₂O,,14,32
+20,"AB01Half + Folic Acid (50 µM, 22.07 mg/L)",30 µl of 1 mg/ml,300 µl,,,,
+21,"AB01Half + myo-Inositol (50 µM, 9.01 mg/L)",30 µl of 1 mg/ml,300 µl,18 mg in 10 mL H₂O,,15,34
+22,"AB01Half + myo-Inositol (50 µM, 9.01 mg/L)",30 µl of 1 mg/ml,300 µl,,,,
+23,DMSO,NA,30 µl,NA,,16,35
+24,DMSO,NA,30 µl,,,,
+25,AB02 (0.9 mg/L),NA,30 µl,9 mg in 5 ml DMSO,,,
+26,AB02 (0.9 mg/L),NA,30 µl,,,,
+27,AB02 (4 mg/L),NA,30 µl,40 mg in 5 ml DMSO,,17,36
+28,AB02 (4 mg/L),NA,30 µl,,,,

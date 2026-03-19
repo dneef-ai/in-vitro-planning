@@ -1,0 +1,47 @@
+Internal bottle number,Sample number,Sample name,Sample Type,Replicate number,Compound details,Compound ID
+1,1,Blank,Single,1,,
+18,1,Blank,Single,2,,
+3,2,TMR,Single,1,,
+20,2,TMR,Single,2,,
+5,3,AB01,Single,1,AB01 (60 µl),CHEM000121
+22,3,AB01,Single,2,AB01 (60 µl),CHEM000121
+7,4,"AB01 + Coenzyme B12 10 µM (10 µM, 15.8 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+7,4,"AB01 + Coenzyme B12 10 µM (10 µM, 15.8 mg/L)",Combination,1,Coenzyme B12 (adenosylcobalamin) 10 µM (250 µl),CHEM000084
+23,4,"AB01 + Coenzyme B12 10 µM (10 µM, 15.8 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+23,4,"AB01 + Coenzyme B12 10 µM (10 µM, 15.8 mg/L)",Combination,2,Coenzyme B12 (adenosylcobalamin) 10 µM (250 µl),CHEM000084
+8,5,"AB01 + α-Ketoisocaproate 10 mM (10000 µM, 1301.4 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+8,5,"AB01 + α-Ketoisocaproate 10 mM (10000 µM, 1301.4 mg/L)",Combination,1,α-Ketoisocaproic acid 10000 µM,CHEM000124
+26,5,"AB01 + α-Ketoisocaproate 10 mM (10000 µM, 1301.4 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+26,5,"AB01 + α-Ketoisocaproate 10 mM (10000 µM, 1301.4 mg/L)",Combination,2,α-Ketoisocaproic acid 10000 µM,CHEM000124
+10,6,"AB01 + Niacin 1 mM (1000 µM, 123.11 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+10,6,"AB01 + Niacin 1 mM (1000 µM, 123.11 mg/L)",Combination,1,Niacin (nicotinic acid) 1000 µM (500 µl),CHEM000001
+27,6,"AB01 + Niacin 1 mM (1000 µM, 123.11 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+27,6,"AB01 + Niacin 1 mM (1000 µM, 123.11 mg/L)",Combination,2,Niacin (nicotinic acid) 1000 µM (500 µl),CHEM000001
+11,7,"AB01 + Sodium tungstate 1 mM (1000 µM, 329.85 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+11,7,"AB01 + Sodium tungstate 1 mM (1000 µM, 329.85 mg/L)",Combination,1,Sodium tungstate dihydrate 1000 µM,CHEM000049
+28,7,"AB01 + Sodium tungstate 1 mM (1000 µM, 329.85 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+28,7,"AB01 + Sodium tungstate 1 mM (1000 µM, 329.85 mg/L)",Combination,2,Sodium tungstate dihydrate 1000 µM,CHEM000049
+12,8,"AB01 + Iron(II) sulfate 0.5 mM (500 µM, 139 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+12,8,"AB01 + Iron(II) sulfate 0.5 mM (500 µM, 139 mg/L)",Combination,1,Iron(II) sulfate heptahydrate 500 µM (250 µl),CHEM000047
+30,8,"AB01 + Iron(II) sulfate 0.5 mM (500 µM, 139 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+30,8,"AB01 + Iron(II) sulfate 0.5 mM (500 µM, 139 mg/L)",Combination,2,Iron(II) sulfate heptahydrate 500 µM (250 µl),CHEM000047
+13,9,"AB01 + Sodium molybdate 1 mM (1000 µM, 241.95 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+13,9,"AB01 + Sodium molybdate 1 mM (1000 µM, 241.95 mg/L)",Combination,1,Sodium molybdate dihydrate 1000 µM,CHEM000048
+31,9,"AB01 + Sodium molybdate 1 mM (1000 µM, 241.95 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+31,9,"AB01 + Sodium molybdate 1 mM (1000 µM, 241.95 mg/L)",Combination,2,Sodium molybdate dihydrate 1000 µM,CHEM000048
+14,10,"AB01 + Choline chloride 5 mM (5000 µM, 698.1 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+14,10,"AB01 + Choline chloride 5 mM (5000 µM, 698.1 mg/L)",Combination,1,Choline chloride 5000 µM,CHEM000051
+32,10,"AB01 + Choline chloride 5 mM (5000 µM, 698.1 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+32,10,"AB01 + Choline chloride 5 mM (5000 µM, 698.1 mg/L)",Combination,2,Choline chloride 5000 µM,CHEM000051
+15,11,"AB01 + Ascorbic acid 5 mM (5000 µM, 880.6 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+15,11,"AB01 + Ascorbic acid 5 mM (5000 µM, 880.6 mg/L)",Combination,1,L-Ascorbic acid 5000 µM,CHEM000003
+34,11,"AB01 + Ascorbic acid 5 mM (5000 µM, 880.6 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+34,11,"AB01 + Ascorbic acid 5 mM (5000 µM, 880.6 mg/L)",Combination,2,L-Ascorbic acid 5000 µM,CHEM000003
+16,12,"AB01 + Itaconic acid 5 mM (5000 µM, 650.5 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+16,12,"AB01 + Itaconic acid 5 mM (5000 µM, 650.5 mg/L)",Combination,1,Itaconic acid 5000 µM,CHEM000135
+35,12,"AB01 + Itaconic acid 5 mM (5000 µM, 650.5 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+35,12,"AB01 + Itaconic acid 5 mM (5000 µM, 650.5 mg/L)",Combination,2,Itaconic acid 5000 µM,CHEM000135
+17,13,"AB01 + Rhein 75 µM (75 µM, 21.32 mg/L)",Combination,1,AB01 (60 µl),CHEM000121
+17,13,"AB01 + Rhein 75 µM (75 µM, 21.32 mg/L)",Combination,1,Rhein 75 µM (250 µl),CHEM000081
+36,13,"AB01 + Rhein 75 µM (75 µM, 21.32 mg/L)",Combination,2,AB01 (60 µl),CHEM000121
+36,13,"AB01 + Rhein 75 µM (75 µM, 21.32 mg/L)",Combination,2,Rhein 75 µM (250 µl),CHEM000081

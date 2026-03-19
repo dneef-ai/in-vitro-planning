@@ -1,0 +1,11 @@
+Compound,Compound ID,Cas number,Stock Prepared,Amount (mg),Solvent amount (mL),Solvent,Target Conc (µM),Target Conc (mg/mL),Silage (mg),Rumen fluid vol (mL)
+AB01,CHEM000121,,Yes,10,10,H₂O,,0.001,1000,60
+Chrysophanol 12.5 µM,,481-74-3,No,,,,12.5,0.00318,1000,60
+Plumbagin 100 µM,,481-42-5,No,,,,100,0.01882,1000,60
+Oryzalin 50 µM,CHEM000198,19044-88-3,No,,,,50,0.01732,1000,60
+Coenzyme B12 (adenosylcobalamin) 10 µM,CHEM000084,13870-90-1,No,,,,10,0.0158,1000,60
+Glutamate dehydrogenase,,,No,,,,,,1000,60
+L-Lactate dehydrogenase,,,No,,,,,,1000,60
+Alcohol dehydrogenase,,,No,,,,,,1000,60
+Alanine dehydrogenase,,,No,,,,,,1000,60
+Malic dehydrogenase,,,No,,,,,,1000,60
